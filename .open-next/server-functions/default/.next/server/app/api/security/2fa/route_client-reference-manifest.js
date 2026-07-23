@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/security/2fa/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"C:\\Users\\irahm\\Downloads\\dashbaordadmin\\src\\app\\api\\security\\2fa\\route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

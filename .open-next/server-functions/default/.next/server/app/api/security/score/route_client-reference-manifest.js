@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/security/score/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"C:\\Users\\irahm\\Downloads\\dashbaordadmin\\src\\app\\api\\security\\score\\route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

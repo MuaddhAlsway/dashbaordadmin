@@ -1,0 +1,1 @@
+"use strict";exports.id=927,exports.ids=[927],exports.modules={82927:(a,b,c)=>{c.d(b,{V:()=>e,verifyTOTP:()=>f});var d=c(64236);function e(a,b="Admin Dashboard"){let c=d.Kl(),f=d.Y3({issuer:b,accountName:a,secret:c});return{secret:c,otpauthUrl:f}}function f(a,b){try{return d.MX({token:a,secret:b})}catch{return!1}}}};
